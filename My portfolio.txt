@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Shantanu's Portfolio</title>
+</head>
+
+<body>
+
+    <h1>My Portfolio</h1>
+
+    <hr>
+
+    <h2>About Me</h2>
+
+    <p>
+        Hello! My name is <b>Shantanu Hiwarkar</b>.<br>
+        I am a first-year B.Tech student at
+        <b>Symbiosis Institute of Technology, Nagpur</b>.<br>
+        I am interested in programming, computers, and technology.
+        I enjoy learning new things and improving my knowledge.
+    </p>
+
+    <hr>
+
+    <h2>My Education</h2>
+
+    <p>
+        <b>College:</b> Symbiosis Institute of Technology, Nagpur<br>
+        <b>Degree:</b> Bachelor of Technology (B.Tech)<br>
+        <b>Branch:</b> Computer Science and Engineering
+    </p>
+
+    <hr>
+
+    <h2>My Skills</h2>
+
+    <ul>
+        <li>HTML Basics</li>
+        <li>C Programming Basics</li>
+        <li>Problem Solving</li>
+        <li>Computer Fundamentals</li>
+    </ul>
+
+    <hr>
+
+    <h2>My Projects</h2>
+
+    <p>
+        <b>1. Personal Portfolio</b><br>
+        I am creating this portfolio using HTML to introduce
+        myself, share my interests, and describe my goals.
+    </p>
+
+    <p>
+        <b>2. Future Projects</b><br>
+        I plan to create more projects as I learn programming
+        and explore new technologies.
+    </p>
+
+    <hr>
+
+    <h2>My Hobbies</h2>
+
+    <ol>
+        <li>Learning New Technologies</li>
+        <li>Listening to Music</li>
+        <li>Playing Sports</li>
+        <li>Learning Programming</li>
+    </ol>
+
+    <hr>
+
+    <h2>My Goals</h2>
+
+    <p>
+        My goal is to become a skilled programmer and improve
+        my technical knowledge.<br>
+        I want to learn different programming languages,
+        develop useful projects, and gain practical experience.
+    </p>
+
+    <hr>
+
+    <h2>A Message From Me</h2>
+
+    <p>
+        I believe that every expert was once a beginner.
+        I am just starting my journey, and I look forward
+        to learning and creating new things.
+    </p>
+
+    <hr>
+
+    <h2>Contact Details</h2>
+
+    <p>
+        <b>Name:</b> Shantanu Hiwarkar<br>
+        <b>Email:</b> shantanu.hiwarkar.batch2026@sitnagpur.siu.edu.in<br>
+        <b>Phone:</b> 92xxxxxxxx<br>
+        <b>College:</b> Symbiosis Institute of Technology<br>
+        <b>City:</b> Nagpur, Maharashtra
+    </p>
+
+    
+    <h3>Thank You for Visiting My Portfolio!</h3>
+
+    <p>Keep Learning, Keep Growing!</p>
+
+</body>
+
+</html>
